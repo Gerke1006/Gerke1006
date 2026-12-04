@@ -168,6 +168,45 @@ class Press:
             self.type(d,(293,251),'PREPROCESS + FILL','mono',15,NAVY)
         return im
 
+    def editorial_plate(self, topic, skill=False):
+        paper, ink = (NAVY, WHITE) if skill else ('#DCE3EB', NAVY)
+        im = Image.new('RGB', (720,340), paper)
+        draw = ImageDraw.Draw(im)
+        for y in range(16,340,12):
+            for x in range(16,720,12):
+                draw.point((x,y),fill=STEEL)
+        if topic == 'mapping':
+            for x, label in [(45,'SOURCE'),(451,'TARGET')]:
+                draw.rectangle((x,54,x+225,280),fill=paper,outline=ink,width=3)
+                self.type(draw,(x+18,72),label,'mono',24,ink)
+                for y in (115,149,183,217,251):
+                    draw.line((x+18,y,x+207,y),fill=ink,width=2)
+                draw.line((x+91,115,x+91,251),fill=ink,width=2)
+            for y1,y2 in [(130,198),(165,130),(199,165)]:
+                draw.line((269,y1,451,y2),fill=ink,width=3)
+                draw.ellipse((447,y2-4,455,y2+4),fill=ink)
+            self.type(draw,(247,300),'KEY  /  UNIT  /  SOURCE', 'mono',22,ink)
+            return im
+        for index in range(3):
+            x = 30 + index * 228
+            draw.rectangle((x,56,x+201,220),fill=paper,outline=ink,width=3)
+            draw.line((x+17,190,x+181,190),fill=ink,width=2)
+            draw.line((x+22,190,x+22,90),fill=ink,width=2)
+            bars = 2**(index+1)
+            stride = 145 / bars
+            for bar in range(bars):
+                left = x+26+bar*stride
+                top = 190-(bar/bars)**2*100
+                draw.rectangle((left,top,left+stride-2,190),outline=ink,width=2)
+            draw.line([(x+k,190-100*((k-26)/145)**2) for k in range(26,172)],
+                      fill=ink,width=3)
+        draw.line((51,269,667,269),fill=ink,width=2)
+        for index,x in enumerate((51,284,512)):
+            draw.ellipse((x-5,264,x+5,274),fill=ink)
+            self.type(draw,(x,286),(('00:00','00:14','00:26') if skill else ('INTRO','EXAMPLE','REFINE'))[index],
+                      'mono',23,ink)
+        return im
+
 def mount(im, art, box, top=.5):
     x,y,r,b=box
     cropped=ImageOps.fit(art,(r-x,b-y),method=Image.Resampling.LANCZOS,centering=(.5,top))
@@ -192,6 +231,11 @@ def main():
         press.project('woodland','林地\n守卫战','2D ROGUELITE',forest,top=.66)
     press.project('daily','每日\nAI 事件','NEWS ARCHIVE',press.newspaper())
     press.project('document-etl','文档抽取\n工作台','DOCUMENT ETL',press.extraction(enriched=True),background=NAVY)
+    guide_paper = '#DCE3EB'
+    press.project('mapping-notes','表格映射\n实战','KNOWLEDGE DOC',press.editorial_plate('mapping'),background=guide_paper)
+    press.project('manim-notes','Manim\n微课分镜','KNOWLEDGE DOC',press.editorial_plate('storyboard'),background=guide_paper)
+    press.project('mapping-skill','映射审查\nSkill','AGENT SKILL',press.editorial_plate('mapping',skill=True),background=NAVY)
+    press.project('manim-skill','动画分镜\nSkill','AGENT SKILL',press.editorial_plate('storyboard',skill=True),background=NAVY)
 
 if __name__=='__main__':
     main()

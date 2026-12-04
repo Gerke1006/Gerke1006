@@ -11,6 +11,11 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 NOTICE = '<!-- Generated from profile.json and projects.json. See docs/MAINTENANCE.md. -->'
+SECTIONS = (
+    ('works', '精选项目', '更多精选项目'),
+    ('knowledge', '知识文档', '更多知识文档'),
+    ('skills', 'Skills', '更多 Skills'),
+)
 
 def plain(value):
     """Escape editorial text so punctuation cannot create Markdown links or HTML."""
@@ -44,13 +49,15 @@ def read_data():
     def load(name):
         return json.loads((ROOT / name).read_text(encoding='utf-8'))
     profile, projects = load('profile.json'), load('projects.json')
-    for field in ('brand','publication','identity','imprint','issue','about','about_en','questions'):
+    for field in ('brand','publication','identity','imprint','issue'):
         plain(profile[field])
     for project in projects:
         if type(project['featured']) is not bool:
             raise ValueError('featured must be true or false')
         if not isinstance(project['tags'], list) or not project['tags']:
             raise ValueError('Each project needs a list of technology tags')
+        if project.get('section', 'works') not in {key for key, _, _ in SECTIONS}:
+            raise ValueError(f'Unknown section for {project["name"]}')
         cover_path(project['cover'])
     if len({p['url'] for p in projects}) != len(projects):
         raise ValueError('Project URLs must be unique')
@@ -59,7 +66,7 @@ def read_data():
 def description(project):
     title = link(project['name'], project['url'])
     tags = ' · '.join(plain(tag) for tag in project['tags'])
-    return f'**{title}**　{tags}  \n{plain(project["summary"])}'
+    return f'**{title}**　{tags}\n\n{plain(project["summary"])}'
 
 def image_link(project, width):
     target = escape(url(project['url']), quote=True)
@@ -92,24 +99,23 @@ def documents(profile, projects):
               '  <source media="(prefers-color-scheme: dark)" srcset="assets/hero/night.webp">\n'
               f'  <img src="assets/hero/cover.webp" width="1400" alt="{alt}">\n'
               '</picture></a></p>')
-    notes = '\n'.join('- ' + link(n['title'], n['url']) + ' — ' + plain(n['description'])
-                      for n in profile['notes'])
-    skills = '\n'.join(f'- **{plain(label)}**　{plain(items)}' for label, items in profile['skills'])
     navigation = ' · '.join([
         '<a href="PROJECTS.md">项目目录</a>',
         *[f'<a href="{escape(url(item["url"]), quote=True)}">{escape(item["label"])}</a>'
           for item in profile['links']],
     ])
-    featured = [project for project in projects if project['featured']]
-    home = [NOTICE, '# 你好，我是 Gerke', jacket, f'<p align="center">{navigation}</p>',
-            '---', '## 精选项目', *gallery(featured[:2])]
-    if len(featured) > 2:
-        home.extend(['<details>\n<summary><strong>更多精选项目</strong></summary>',
-                     *gallery(featured[2:]), '</details>'])
-    home.extend(['---', '## 工程笔记', notes, plain(profile['questions']), '---',
-                 '## 关于我', plain(profile['about']), '*'+plain(profile['about_en'])+'*', skills])
-    catalog = [NOTICE, '# 项目目录 · Works Index', '[返回个人主页](README.md)',
-               *map(catalog_entry, projects)]
+    home = [NOTICE, '# 你好，我是 Gerke', jacket, f'<p align="center">{navigation}</p>']
+    catalog = [NOTICE, '# 项目目录 · Works Index', '[返回个人主页](README.md)']
+    for key, heading, more in SECTIONS:
+        group = [project for project in projects if project.get('section', 'works') == key]
+        featured = [project for project in group if project['featured']]
+        if group:
+            catalog.extend([f'## {heading}', *map(catalog_entry, group)])
+        if featured:
+            home.extend(['---', f'## {heading}', *gallery(featured[:2])])
+        if len(featured) > 2:
+            home.extend([f'<details>\n<summary><strong>{more}</strong></summary>',
+                         *gallery(featured[2:]), '</details>'])
     return {name: '\n\n'.join(part for part in parts if part)+'\n'
             for name, parts in [('README.md', home), ('PROJECTS.md', catalog)]}
 
