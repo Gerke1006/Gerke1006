@@ -1,13 +1,4 @@
 {
-  "brand": "GERKE",
-  "publication": "课后制作室",
-  "imprint": "AFTER CLASS PRESS",
-  "issue": "01",
-  "identity": "南开大学 · 软件工程本科生",
-  "links": [
-    {
-      "label": "GitHub · @Gerke1006",
-      "url": "https://github.com/Gerke1006"
-    }
-  ]
+  "brand": "Gerke",
+  "links": []
 }

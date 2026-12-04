@@ -1,4 +1,4 @@
-# 维护《课后制作室》
+# 维护 Gerke 的 GitHub 主页
 
 ## 日常更新
 
@@ -11,7 +11,7 @@ python scripts/validate.py
 
 | 文件 | 用途 |
 | --- | --- |
-| `profile.json` | 刊名、字号文字、自我介绍、工程笔记、工具与兴趣、公开链接 |
+| `profile.json` | 字标与公开链接 |
 | `projects.json` | 经过人工确认的项目、顺序、简介、技术标签和封面路径 |
 | `assets/hero/` | 桌面与窄屏各一对深浅色刊头 |
 | `assets/projects/` | 主页直接加载的项目封面 |
@@ -38,9 +38,9 @@ python scripts/validate.py
 
 ### 重排封面
 
-`profile.json` 中的品牌、刊名、期号和身份文字同时出现在刊头中。改动这些字段时，先重建刊头或替换四张成品，再运行日常生成。主页加载成品，日常添加项目不需要安装图像工具。
+`profile.json` 中的字标显示在封面中。改动字标时，先重建封面或替换四张成品，再运行日常生成。主页加载成品，日常添加项目不需要安装图像工具。
 
-参考环境为 Windows、Pillow 11.1 和已安装的 Impact、Consolas Bold、Microsoft YaHei、Microsoft YaHei Bold、Times New Roman Bold。脚本从系统读取字体。其他机器可通过 `--fonts` 指向有权使用的对应字体文件目录，或改用自己的排版工具导出同名图片。
+参考环境为 Windows、Pillow 11.1 和已安装的 Impact、Consolas Bold、Microsoft YaHei Bold、Times New Roman Bold。脚本从系统读取字体。其他机器可通过 `--fonts` 指向有权使用的对应字体文件目录，或改用自己的排版工具导出同名图片。
 
 ```sh
 python -m pip install Pillow==11.1.0

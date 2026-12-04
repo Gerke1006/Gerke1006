@@ -49,8 +49,7 @@ def read_data():
     def load(name):
         return json.loads((ROOT / name).read_text(encoding='utf-8'))
     profile, projects = load('profile.json'), load('projects.json')
-    for field in ('brand','publication','identity','imprint','issue'):
-        plain(profile[field])
+    plain(profile['brand'])
     for project in projects:
         if type(project['featured']) is not bool:
             raise ValueError('featured must be true or false')
@@ -91,8 +90,7 @@ def catalog_entry(project):
     ])
 
 def documents(profile, projects):
-    alt = escape(f'{profile["brand"]} · {profile["publication"]} | {profile["identity"]}，'
-                 '格尔克靠在床头用笔记本电脑写代码', quote=True)
+    alt = escape(f'{profile["brand"]} 靠在床头用笔记本电脑写代码', quote=True)
     jacket = ('<p align="center"><a href="PROJECTS.md"><picture>\n'
               '  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero/compact-night.webp">\n'
               '  <source media="(max-width: 600px)" srcset="assets/hero/compact.webp">\n'
@@ -104,7 +102,7 @@ def documents(profile, projects):
         *[f'<a href="{escape(url(item["url"]), quote=True)}">{escape(item["label"])}</a>'
           for item in profile['links']],
     ])
-    home = [NOTICE, '# 你好，我是 Gerke', jacket, f'<p align="center">{navigation}</p>']
+    home = [NOTICE, jacket, f'<p align="center">{navigation}</p>']
     catalog = [NOTICE, '# 项目目录 · Works Index', '[返回个人主页](README.md)']
     for key, heading, more in SECTIONS:
         group = [project for project in projects if project.get('section', 'works') == key]

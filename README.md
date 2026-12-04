@@ -1,15 +1,13 @@
 <!-- Generated from profile.json and projects.json. See docs/MAINTENANCE.md. -->
 
-# 你好，我是 Gerke
-
 <p align="center"><a href="PROJECTS.md"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero/compact-night.webp">
   <source media="(max-width: 600px)" srcset="assets/hero/compact.webp">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero/night.webp">
-  <img src="assets/hero/cover.webp" width="1400" alt="GERKE · 课后制作室 | 南开大学 · 软件工程本科生，格尔克靠在床头用笔记本电脑写代码">
+  <img src="assets/hero/cover.webp" width="1400" alt="Gerke 靠在床头用笔记本电脑写代码">
 </picture></a></p>
 
-<p align="center"><a href="PROJECTS.md">项目目录</a> · <a href="https://github.com/Gerke1006">GitHub · @Gerke1006</a></p>
+<p align="center"><a href="PROJECTS.md">项目目录</a></p>
 
 ---
 

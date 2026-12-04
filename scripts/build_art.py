@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 NAVY, INK, WHITE = '#152F55', '#121820', '#FAFAF9'
 GRAY, STEEL = '#D5D8DD', '#8597AF'
 FACES = {'display': 'impact.ttf', 'mono': 'consolab.ttf', 'han': 'msyhbd.ttc',
-         'regular': 'msyh.ttc', 'serif': 'timesbd.ttf'}
+         'serif': 'timesbd.ttf'}
 
 class Press:
     def __init__(self, fonts):
@@ -25,37 +25,24 @@ class Press:
         draw.text(xy, text, fill=color, font=font, anchor='lt')
 
     def hero(self, profile, art, dark=False, compact=False):
-        w, h = (800, 684) if compact else (1400, 504)
+        w, h = (800, 586) if compact else (1400, 480)
         paper = '#182332' if dark else WHITE
         ink = WHITE if dark else INK
         fg = WHITE if dark else NAVY
-        im = Image.new('RGB', (w,h), paper)
-        d = ImageDraw.Draw(im)
-        def t(x, y, text, face, size, color=None, max_width=None):
-            self.type(d,(x,y),text,face,size,color or ink,max_width)
-        # Masthead band and a solid block mark aligned to the text column.
-        d.rectangle((0,0,w,48), fill=INK)
-        d.rectangle((20,13,28,34),fill=WHITE)
-        d.rectangle((32,13,38,34),fill=GRAY)
-        t(52,13,profile['imprint'], 'mono',23,WHITE)
-        t(w-208,13,'EDITION   /   '+profile['issue'],'mono',21,WHITE)
+        im = Image.new('RGB', (w, h), paper)
         if compact:
-            t(23,68,profile['brand'],'display',99,fg,345)
-            t(394,78,profile['publication'],'han',48)
-            t(396,142,profile['identity'],'regular',26)
-            mount(im, art, (16,196,w-16,598), top=.03)
-            d.rectangle((16,196,w-17,597),outline=ink,width=2)
-            t(23,623,'工程与创作', 'han',36)
-            t(322,638,'SYSTEMS   /   MOVING IMAGE', 'mono',24)
+            art_bounds = (16, 172, w-16, h-16)
+            wordmark = (29, 26)
+            size, text_width = 145, 750
         else:
-            mount(im, art, (607,61,w-13,h-16), top=.03)
-            d.rectangle((607,61,w-14,h-17),outline=ink,width=2)
-            t(31,78,profile['publication'], 'han',54)
-            d.line((34,156,576,156), fill=ink,width=2)
-            t(24,174,profile['brand'], 'display',208,fg,548)
-            t(35,378,profile['identity'], 'han',32)
-            d.line((34,427,576,427), fill=ink,width=2)
-            t(35,451,'SYSTEMS   /   MOVING IMAGE', 'mono',23)
+            art_bounds = (567, 14, w-14, h-14)
+            wordmark = (44, 143)
+            size, text_width = 228, 490
+        mount(im, art, art_bounds, top=.03)
+        d = ImageDraw.Draw(im)
+        self.type(d, wordmark, profile['brand'], 'display', size, fg, text_width)
+        left, top, right, bottom = art_bounds
+        d.rectangle((left,top,right-1,bottom-1),outline=ink,width=2)
         d.rectangle((0,0,w-1,h-1),outline=ink,width=2)
         return im
 
