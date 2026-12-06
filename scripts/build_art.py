@@ -25,25 +25,25 @@ class Press:
         draw.text(xy, text, fill=color, font=font, anchor='lt')
 
     def hero(self, profile, art, dark=False, compact=False):
-        w, h = (800, 586) if compact else (1400, 480)
-        paper = '#182332' if dark else WHITE
-        ink = WHITE if dark else INK
-        fg = WHITE if dark else NAVY
+        w, h = (800, 564) if compact else (1400, 460)
+        paper = '#25283c' if dark else '#eeedf4'
+        edge = '#646984' if dark else '#aeb2c6'
+        fg = '#f0eff8' if dark else '#282f4c'
         im = Image.new('RGB', (w, h), paper)
         if compact:
-            art_bounds = (16, 172, w-16, h-16)
-            wordmark = (29, 26)
-            size, text_width = 145, 750
+            mount(im, art, (0, 154, w, h), top=.04)
+            d = ImageDraw.Draw(im)
+            d.polygon(((0, 135), (w, 115), (w, 179), (0, 157)), fill=paper)
+            wordmark = (29, 22)
+            size, text_width = 138, 750
         else:
-            art_bounds = (567, 14, w-14, h-14)
-            wordmark = (44, 143)
-            size, text_width = 228, 490
-        mount(im, art, art_bounds, top=.03)
-        d = ImageDraw.Draw(im)
+            mount(im, art, (499, 0, w, h), top=.05)
+            d = ImageDraw.Draw(im)
+            d.polygon(((0, 0), (626, 0), (514, h), (0, h)), fill=paper)
+            wordmark = (44, 132)
+            size, text_width = 230, 464
         self.type(d, wordmark, profile['brand'], 'display', size, fg, text_width)
-        left, top, right, bottom = art_bounds
-        d.rectangle((left,top,right-1,bottom-1),outline=ink,width=2)
-        d.rectangle((0,0,w-1,h-1),outline=ink,width=2)
+        d.rectangle((0, 0, w-1, h-1), outline=edge, width=2)
         return im
 
     def project(self, key, title, category, visual, top=.5, background=None):

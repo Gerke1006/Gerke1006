@@ -7,6 +7,11 @@
   <img src="assets/hero/cover.webp" width="1400" alt="Gerke 靠在床头用笔记本电脑写代码">
 </picture></a></p>
 
+<p align="center"><picture>
+  <source media="(max-width: 600px)" srcset="assets/contributions/calendar-compact.svg">
+  <img src="assets/contributions/calendar.svg" width="1400" alt="GitHub 公开贡献日历 · 最近 15 周">
+</picture></p>
+
 <p align="center"><a href="PROJECTS.md">项目目录</a></p>
 
 ---

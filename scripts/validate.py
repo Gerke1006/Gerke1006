@@ -5,6 +5,7 @@ from html import unescape
 from pathlib import Path
 import re
 import sys
+from xml.etree import ElementTree
 from urllib.parse import quote, unquote, urldefrag, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
@@ -29,6 +30,12 @@ def verify_image(path):
         ok = data.startswith(b'\x89PNG\r\n\x1a\n') and data[-8:-4] == b'IEND'
     elif path.suffix == '.jpg':
         ok = data.startswith(b'\xff\xd8') and data.endswith(b'\xff\xd9')
+    elif path.suffix == '.svg':
+        try:
+            svg = ElementTree.fromstring(data)
+        except ElementTree.ParseError as error:
+            raise ValueError(f'Invalid SVG: {path.name}') from error
+        ok = svg.tag == '{http://www.w3.org/2000/svg}svg' and bool(svg.get('viewBox'))
     else:
         ok = False
     if not ok:

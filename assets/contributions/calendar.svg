@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="193" viewBox="0 0 840 193" role="img" aria-labelledby="activity-title activity-desc">
+<title id="activity-title">GitHub 公开贡献</title>
+<desc id="activity-desc">2026-08-30 至 2026-12-06 的 GitHub 公开贡献日历，共显示十五周。</desc>
+<style>
+.panel{fill:#f3f2f7;stroke:#c7c9d6}.ink{fill:#202641}.muted{fill:#51596e}
+.d0{fill:#dedfe8}.d1{fill:#aceebb}.d2{fill:#4ac26b}.d3{fill:#2da44e}.d4{fill:#116329}
+@media (prefers-color-scheme:dark){
+.panel{fill:#1b2031;stroke:#464c64}.ink{fill:#eef0fb}.muted{fill:#b5bdd4}
+.d0{fill:#343849}.d1{fill:#0e6338}.d2{fill:#17894b}.d3{fill:#2bbd65}.d4{fill:#65e38e}
+}
+</style>
+<rect class="panel" x=".5" y=".5" width="839" height="192" rx="12"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif">
+<text class="ink" x="33" y="75" font-size="31" font-weight="700">GitHub 公开贡献</text>
+<text class="muted" x="33" y="103" font-size="16">2026.08.30 — 2026.12.06</text>
+<text class="muted" x="426" y="26" font-size="13">8月</text>
+<text class="muted" x="451" y="26" font-size="13">9月</text>
+<text class="muted" x="551" y="26" font-size="13">10月</text>
+<text class="muted" x="651" y="26" font-size="13">11月</text>
+<text class="muted" x="776" y="26" font-size="13">12月</text>
+<rect x="426" y="36" width="17" height="17" rx="3" class="d0"/>
+<rect x="426" y="57" width="17" height="17" rx="3" class="d0"/>
+<rect x="426" y="78" width="17" height="17" rx="3" class="d0"/>
+<rect x="426" y="99" width="17" height="17" rx="3" class="d0"/>
+<rect x="426" y="120" width="17" height="17" rx="3" class="d0"/>
+<rect x="426" y="141" width="17" height="17" rx="3" class="d0"/>
+<rect x="426" y="162" width="17" height="17" rx="3" class="d0"/>
+<rect x="451" y="36" width="17" height="17" rx="3" class="d0"/>
+<rect x="451" y="57" width="17" height="17" rx="3" class="d0"/>
+<rect x="451" y="78" width="17" height="17" rx="3" class="d0"/>
+<rect x="451" y="99" width="17" height="17" rx="3" class="d0"/>
+<rect x="451" y="120" width="17" height="17" rx="3" class="d0"/>
+<rect x="451" y="141" width="17" height="17" rx="3" class="d0"/>
+<rect x="451" y="162" width="17" height="17" rx="3" class="d0"/>
+<rect x="476" y="36" width="17" height="17" rx="3" class="d0"/>
+<rect x="476" y="57" width="17" height="17" rx="3" class="d0"/>
+<rect x="476" y="78" width="17" height="17" rx="3" class="d0"/>
+<rect x="476" y="99" width="17" height="17" rx="3" class="d0"/>
+<rect x="476" y="120" width="17" height="17" rx="3" class="d0"/>
+<rect x="476" y="141" width="17" height="17" rx="3" class="d0"/>
+<rect x="476" y="162" width="17" height="17" rx="3" class="d0"/>
+<rect x="501" y="36" width="17" height="17" rx="3" class="d1"/>
+<rect x="501" y="57" width="17" height="17" rx="3" class="d0"/>
+<rect x="501" y="78" width="17" height="17" rx="3" class="d0"/>
+<rect x="501" y="99" width="17" height="17" rx="3" class="d0"/>
+<rect x="501" y="120" width="17" height="17" rx="3" class="d0"/>
+<rect x="501" y="141" width="17" height="17" rx="3" class="d0"/>
+<rect x="501" y="162" width="17" height="17" rx="3" class="d0"/>
+<rect x="526" y="36" width="17" height="17" rx="3" class="d1"/>
+<rect x="526" y="57" width="17" height="17" rx="3" class="d0"/>
+<rect x="526" y="78" width="17" height="17" rx="3" class="d0"/>
+<rect x="526" y="99" width="17" height="17" rx="3" class="d0"/>
+<rect x="526" y="120" width="17" height="17" rx="3" class="d0"/>
+<rect x="526" y="141" width="17" height="17" rx="3" class="d0"/>
+<rect x="526" y="162" width="17" height="17" rx="3" class="d0"/>
+<rect x="551" y="36" width="17" height="17" rx="3" class="d0"/>
+<rect x="551" y="57" width="17" height="17" rx="3" class="d0"/>
+<rect x="551" y="78" width="17" height="17" rx="3" class="d0"/>
+<rect x="551" y="99" width="17" height="17" rx="3" class="d0"/>
+<rect x="551" y="120" width="17" height="17" rx="3" class="d0"/>
+<rect x="551" y="141" width="17" height="17" rx="3" class="d0"/>
+<rect x="551" y="162" width="17" height="17" rx="3" class="d0"/>
+<rect x="576" y="36" width="17" height="17" rx="3" class="d0"/>
+<rect x="576" y="57" width="17" height="17" rx="3" class="d0"/>
+<rect x="576" y="78" width="17" height="17" rx="3" class="d0"/>
+<rect x="576" y="99" width="17" height="17" rx="3" class="d0"/>
+<rect x="576" y="120" width="17" height="17" rx="3" class="d0"/>
+<rect x="576" y="141" width="17" height="17" rx="3" class="d0"/>
+<rect x="576" y="162" width="17" height="17" rx="3" class="d0"/>
+<rect x="601" y="36" width="17" height="17" rx="3" class="d0"/>
+<rect x="601" y="57" width="17" height="17" rx="3" class="d0"/>
+<rect x="601" y="78" width="17" height="17" rx="3" class="d0"/>
+<rect x="601" y="99" width="17" height="17" rx="3" class="d0"/>
+<rect x="601" y="120" width="17" height="17" rx="3" class="d0"/>
+<rect x="601" y="141" width="17" height="17" rx="3" class="d0"/>
+<rect x="601" y="162" width="17" height="17" rx="3" class="d0"/>
+<rect x="626" y="36" width="17" height="17" rx="3" class="d0"/>
+<rect x="626" y="57" width="17" height="17" rx="3" class="d0"/>
+<rect x="626" y="78" width="17" height="17" rx="3" class="d0"/>
+<rect x="626" y="99" width="17" height="17" rx="3" class="d0"/>
+<rect x="626" y="120" width="17" height="17" rx="3" class="d0"/>
+<rect x="626" y="141" width="17" height="17" rx="3" class="d0"/>
+<rect x="626" y="162" width="17" height="17" rx="3" class="d0"/>
+<rect x="651" y="36" width="17" height="17" rx="3" class="d0"/>
+<rect x="651" y="57" width="17" height="17" rx="3" class="d0"/>
+<rect x="651" y="78" width="17" height="17" rx="3" class="d0"/>
+<rect x="651" y="99" width="17" height="17" rx="3" class="d0"/>
+<rect x="651" y="120" width="17" height="17" rx="3" class="d0"/>
+<rect x="651" y="141" width="17" height="17" rx="3" class="d0"/>
+<rect x="651" y="162" width="17" height="17" rx="3" class="d0"/>
+<rect x="676" y="36" width="17" height="17" rx="3" class="d0"/>
+<rect x="676" y="57" width="17" height="17" rx="3" class="d0"/>
+<rect x="676" y="78" width="17" height="17" rx="3" class="d0"/>
+<rect x="676" y="99" width="17" height="17" rx="3" class="d0"/>
+<rect x="676" y="120" width="17" height="17" rx="3" class="d0"/>
+<rect x="676" y="141" width="17" height="17" rx="3" class="d0"/>
+<rect x="676" y="162" width="17" height="17" rx="3" class="d3"/>
+<rect x="701" y="36" width="17" height="17" rx="3" class="d1"/>
+<rect x="701" y="57" width="17" height="17" rx="3" class="d2"/>
+<rect x="701" y="78" width="17" height="17" rx="3" class="d0"/>
+<rect x="701" y="99" width="17" height="17" rx="3" class="d0"/>
+<rect x="701" y="120" width="17" height="17" rx="3" class="d0"/>
+<rect x="701" y="141" width="17" height="17" rx="3" class="d1"/>
+<rect x="701" y="162" width="17" height="17" rx="3" class="d0"/>
+<rect x="726" y="36" width="17" height="17" rx="3" class="d1"/>
+<rect x="726" y="57" width="17" height="17" rx="3" class="d1"/>
+<rect x="726" y="78" width="17" height="17" rx="3" class="d1"/>
+<rect x="726" y="99" width="17" height="17" rx="3" class="d0"/>
+<rect x="726" y="120" width="17" height="17" rx="3" class="d0"/>
+<rect x="726" y="141" width="17" height="17" rx="3" class="d0"/>
+<rect x="726" y="162" width="17" height="17" rx="3" class="d0"/>
+<rect x="751" y="36" width="17" height="17" rx="3" class="d4"/>
+<rect x="751" y="57" width="17" height="17" rx="3" class="d1"/>
+<rect x="751" y="78" width="17" height="17" rx="3" class="d1"/>
+<rect x="751" y="99" width="17" height="17" rx="3" class="d0"/>
+<rect x="751" y="120" width="17" height="17" rx="3" class="d1"/>
+<rect x="751" y="141" width="17" height="17" rx="3" class="d4"/>
+<rect x="751" y="162" width="17" height="17" rx="3" class="d2"/>
+<rect x="776" y="36" width="17" height="17" rx="3" class="d1"/>
+<text class="muted" x="33" y="134" font-size="12">少</text>
+<rect x="52" y="124" width="11" height="11" rx="3" class="d0"/>
+<rect x="67" y="124" width="11" height="11" rx="3" class="d1"/>
+<rect x="82" y="124" width="11" height="11" rx="3" class="d2"/>
+<rect x="97" y="124" width="11" height="11" rx="3" class="d3"/>
+<rect x="112" y="124" width="11" height="11" rx="3" class="d4"/>
+<text class="muted" x="133" y="134" font-size="12">多</text>
+</g>
+</svg>

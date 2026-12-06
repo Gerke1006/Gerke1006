@@ -50,6 +50,8 @@ def read_data():
         return json.loads((ROOT / name).read_text(encoding='utf-8'))
     profile, projects = load('profile.json'), load('projects.json')
     plain(profile['brand'])
+    if not re.fullmatch(r'[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*', profile['github']):
+        raise ValueError('Invalid GitHub handle')
     for project in projects:
         if type(project['featured']) is not bool:
             raise ValueError('featured must be true or false')
@@ -102,7 +104,12 @@ def documents(profile, projects):
         *[f'<a href="{escape(url(item["url"]), quote=True)}">{escape(item["label"])}</a>'
           for item in profile['links']],
     ])
-    home = [NOTICE, jacket, f'<p align="center">{navigation}</p>']
+    activity = ('<p align="center"><picture>\n'
+                '  <source media="(max-width: 600px)" srcset="assets/contributions/calendar-compact.svg">\n'
+                '  <img src="assets/contributions/calendar.svg" width="1400" '
+                'alt="GitHub 公开贡献日历 · 最近 15 周">\n'
+                '</picture></p>')
+    home = [NOTICE, jacket, activity, f'<p align="center">{navigation}</p>']
     catalog = [NOTICE, '# 项目目录 · Works Index', '[返回个人主页](README.md)']
     for key, heading, more in SECTIONS:
         group = [project for project in projects if project.get('section', 'works') == key]

@@ -11,9 +11,10 @@ python scripts/validate.py
 
 | 文件 | 用途 |
 | --- | --- |
-| `profile.json` | 字标与公开链接 |
+| `profile.json` | 字标、公开 GitHub 用户名与其他链接 |
 | `projects.json` | 经过人工确认的项目、顺序、简介、技术标签和封面路径 |
 | `assets/hero/` | 桌面与窄屏各一对深浅色刊头 |
+| `assets/contributions/` | README 顶部的公开贡献图，分桌面与窄屏 |
 | `assets/projects/` | 主页直接加载的项目封面 |
 | `design/` | 格尔克和林地水豚的高分辨率 WebP 插画母图 |
 | `scripts/build_art.py` | 可选的刊头与八张封面排印脚本 |
@@ -38,7 +39,14 @@ python scripts/validate.py
 
 ### 重排封面
 
+
 `profile.json` 中的字标显示在封面中。改动字标时，先重建封面或替换四张成品，再运行日常生成。主页加载成品，日常添加项目不需要安装图像工具。
+
+### 刷新贡献图
+
+贡献图按连续十五个日历周取用 GitHub 未登录访客能看到的原生贡献等级，最后一周按实际已经公布的日期绘制。每天由 GitHub Actions 更新。也可以手动运行 `python scripts/sync_contributions.py`。仅两张贡献图会被重新生成。上游日历缺失时，生成器保留现有图像。
+
+### 生成封面的环境
 
 参考环境为 Windows、Pillow 11.1 和已安装的 Impact、Consolas Bold、Microsoft YaHei Bold、Times New Roman Bold。脚本从系统读取字体。其他机器可通过 `--fonts` 指向有权使用的对应字体文件目录，或改用自己的排版工具导出同名图片。
 
