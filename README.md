@@ -9,7 +9,7 @@
 
 <p align="center"><picture>
   <source media="(max-width: 600px)" srcset="assets/contributions/calendar-compact.svg">
-  <img src="assets/contributions/calendar.svg" width="1400" alt="GitHub 公开贡献日历 · 最近 15 周">
+  <img src="assets/contributions/calendar.svg" width="1400" alt="软件工程师 / C++开发 / agent开发 / 游戏开发 · GitHub 公开贡献日历">
 </picture></p>
 
 <p align="center"><a href="PROJECTS.md">项目目录</a></p>

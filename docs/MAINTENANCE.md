@@ -11,7 +11,7 @@ python scripts/validate.py
 
 | 文件 | 用途 |
 | --- | --- |
-| `profile.json` | 字标、公开 GitHub 用户名与其他链接 |
+| `profile.json` | 字标、身份、公开 GitHub 用户名与其他链接 |
 | `projects.json` | 经过人工确认的项目、顺序、简介、技术标签和封面路径 |
 | `assets/hero/` | 桌面与窄屏各一对深浅色刊头 |
 | `assets/contributions/` | README 顶部的公开贡献图，分桌面与窄屏 |

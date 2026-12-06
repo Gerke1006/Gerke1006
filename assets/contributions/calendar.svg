@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="193" viewBox="0 0 840 193" role="img" aria-labelledby="activity-title activity-desc">
-<title id="activity-title">GitHub 公开贡献</title>
+<title id="activity-title">软件工程师 / C++开发 / agent开发 / 游戏开发</title>
 <desc id="activity-desc">2026-08-30 至 2026-12-06 的 GitHub 公开贡献日历，共显示十五周。</desc>
 <style>
 .panel{fill:#f3f2f7;stroke:#c7c9d6}.ink{fill:#202641}.muted{fill:#51596e}
@@ -11,8 +11,8 @@
 </style>
 <rect class="panel" x=".5" y=".5" width="839" height="192" rx="12"/>
 <g font-family="system-ui, Microsoft YaHei, sans-serif">
-<text class="ink" x="33" y="75" font-size="31" font-weight="700">GitHub 公开贡献</text>
-<text class="muted" x="33" y="103" font-size="16">2026.08.30 — 2026.12.06</text>
+<text class="ink" x="33" y="85" font-size="34" font-weight="700">软件工程师</text>
+<text class="muted" x="33" y="122" font-size="21">C++开发 / agent开发 / 游戏开发</text>
 <text class="muted" x="426" y="26" font-size="13">8月</text>
 <text class="muted" x="451" y="26" font-size="13">9月</text>
 <text class="muted" x="551" y="26" font-size="13">10月</text>
@@ -117,12 +117,5 @@
 <rect x="751" y="141" width="17" height="17" rx="3" class="d4"/>
 <rect x="751" y="162" width="17" height="17" rx="3" class="d2"/>
 <rect x="776" y="36" width="17" height="17" rx="3" class="d2"/>
-<text class="muted" x="33" y="134" font-size="12">少</text>
-<rect x="52" y="124" width="11" height="11" rx="3" class="d0"/>
-<rect x="67" y="124" width="11" height="11" rx="3" class="d1"/>
-<rect x="82" y="124" width="11" height="11" rx="3" class="d2"/>
-<rect x="97" y="124" width="11" height="11" rx="3" class="d3"/>
-<rect x="112" y="124" width="11" height="11" rx="3" class="d4"/>
-<text class="muted" x="133" y="134" font-size="12">多</text>
 </g>
 </svg>

@@ -1,6 +1,7 @@
 """Render the recent anonymous GitHub contribution calendar as responsive SVGs."""
 import argparse
 from datetime import date, timedelta
+from html import escape
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -59,19 +60,20 @@ def box(x, y, size, level):
     return f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="3" class="d{level}"/>'
 
 
-def chart(start, end, days, compact):
-    width, height = (420, 250) if compact else (840, 193)
+def chart(start, end, days, roles, compact):
+    width, height = (420, 232) if compact else (840, 193)
+    primary_role, *other_roles = roles
     if compact:
         x, y, step, row_step, size = 31, 83, 24, 20, 16
-        text_x, title_y, period_y, legend_y = 28, 32, 55, 235
+        text_x, title_y, roles_y = 28, 32, 56
     else:
         x, y, step, row_step, size = 426, 36, 25, 21, 17
-        text_x, title_y, period_y, legend_y = 33, 75, 103, 134
+        text_x, title_y, roles_y = 33, 85, 122
 
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
         f'viewBox="0 0 {width} {height}" role="img" aria-labelledby="activity-title activity-desc">',
-        '<title id="activity-title">GitHub 公开贡献</title>',
+        f'<title id="activity-title">{escape(" / ".join(roles))}</title>',
         f'<desc id="activity-desc">{start} 至 {end} 的 GitHub 公开贡献日历，共显示十五周。</desc>',
         '<style>',
         '.panel{fill:#f3f2f7;stroke:#c7c9d6}.ink{fill:#202641}.muted{fill:#51596e}',
@@ -83,10 +85,10 @@ def chart(start, end, days, compact):
         '</style>',
         f'<rect class="panel" x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="12"/>',
         '<g font-family="system-ui, Microsoft YaHei, sans-serif">',
-        f'<text class="ink" x="{text_x}" y="{title_y}" font-size="{23 if compact else 31}" '
-        'font-weight="700">GitHub 公开贡献</text>',
-        f'<text class="muted" x="{text_x}" y="{period_y}" font-size="{13 if compact else 16}">'
-        f'{start:%Y.%m.%d} — {end:%Y.%m.%d}</text>',
+        f'<text class="ink" x="{text_x}" y="{title_y}" font-size="{23 if compact else 34}" '
+        f'font-weight="700">{escape(primary_role)}</text>',
+        f'<text class="muted" x="{text_x}" y="{roles_y}" font-size="{15 if compact else 21}">'
+        f'{escape(" / ".join(other_roles))}</text>',
     ]
     previous_month = None
     for index in range(WEEKS):
@@ -99,11 +101,6 @@ def chart(start, end, days, compact):
         column, row = divmod((day - start).days, 7)
         out.append(box(x + column * step, y + row * row_step, size, level))
 
-    legend_x = x + 245 if compact else text_x
-    out.append(f'<text class="muted" x="{legend_x}" y="{legend_y}" font-size="12">少</text>')
-    for level in range(5):
-        out.append(box(legend_x + 19 + 15 * level, legend_y - 10, 11, level))
-    out.append(f'<text class="muted" x="{legend_x + 100}" y="{legend_y}" font-size="12">多</text>')
     out.extend(['</g>', '</svg>'])
     return '\n'.join(out) + '\n'
 
@@ -118,7 +115,7 @@ def main():
     folder = ROOT / 'assets' / 'contributions'
     folder.mkdir(parents=True, exist_ok=True)
     for name, compact in [('calendar.svg', False), ('calendar-compact.svg', True)]:
-        write_changed(folder / name, chart(start, end, days, compact))
+        write_changed(folder / name, chart(start, end, days, profile['roles'], compact))
     print(f'Rendered {len(days)} public days, from {start} through {end}.')
 
 
