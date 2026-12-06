@@ -116,7 +116,7 @@
 <rect x="343" y="163" width="16" height="16" rx="3" class="d1"/>
 <rect x="343" y="183" width="16" height="16" rx="3" class="d4"/>
 <rect x="343" y="203" width="16" height="16" rx="3" class="d2"/>
-<rect x="367" y="83" width="16" height="16" rx="3" class="d1"/>
+<rect x="367" y="83" width="16" height="16" rx="3" class="d2"/>
 <text class="muted" x="276" y="235" font-size="12">少</text>
 <rect x="295" y="225" width="11" height="11" rx="3" class="d0"/>
 <rect x="310" y="225" width="11" height="11" rx="3" class="d1"/>
