@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="193" viewBox="0 0 840 193" role="img" aria-labelledby="activity-title activity-desc">
 <title id="activity-title">软件工程师 / C++开发 / agent开发 / 游戏开发</title>
-<desc id="activity-desc">2026-08-30 至 2026-12-09 的 GitHub 公开贡献日历，共显示十五周。</desc>
+<desc id="activity-desc">2026-08-30 至 2026-12-10 的 GitHub 公开贡献日历，共显示十五周。</desc>
 <style>
 .panel{fill:#f3f2f7;stroke:#c7c9d6}.ink{fill:#202641}.muted{fill:#51596e}
 .d0{fill:#dedfe8}.d1{fill:#aceebb}.d2{fill:#4ac26b}.d3{fill:#2da44e}.d4{fill:#116329}
@@ -120,5 +120,6 @@
 <rect x="776" y="57" width="17" height="17" rx="3" class="d3"/>
 <rect x="776" y="78" width="17" height="17" rx="3" class="d4"/>
 <rect x="776" y="99" width="17" height="17" rx="3" class="d2"/>
+<rect x="776" y="120" width="17" height="17" rx="3" class="d1"/>
 </g>
 </svg>
