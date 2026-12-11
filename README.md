@@ -27,7 +27,11 @@
 <summary><strong>更多精选项目</strong></summary>
 
 <p>
+  <a href="https://github.com/Gerke1006/StudyLoop"><picture><img src="assets/projects/studyloop.webp" width="49%" alt="StudyLoop。知识泡泡展示死锁预防及其与资源分配的联系。把课件、笔记和试卷整理成知识泡泡图，查看原文并找出常考且不熟的概念。"></picture></a>
   <a href="https://github.com/Gerke1006/Qoder_Game"><picture><img src="assets/projects/woodland.webp" width="49%" alt="林地守卫战。水豚衔着橘子穿过月下树林。在随机地图中走位、升级，完成五轮生存试炼并迎战首领。"></picture></a>
+</p>
+
+<p>
   <a href="https://github.com/Gerke1006/daily-ai-news"><picture><img src="assets/projects/daily.webp" width="49%" alt="每日 AI 事件。叠放的报纸与经纬线地球图。按日归档的 AI 新闻短摘要，每条保留原文入口。"></picture></a>
 </p>
 

@@ -31,6 +31,21 @@
     "featured": true
   },
   {
+    "name": "StudyLoop",
+    "cover": "assets/projects/studyloop.webp",
+    "alt": "知识泡泡展示死锁预防及其与资源分配的联系",
+    "url": "https://github.com/Gerke1006/StudyLoop",
+    "summary": "把课件、笔记和试卷整理成知识泡泡图，查看原文并找出常考且不熟的概念。",
+    "detail": "支持按来源追溯和修正知识关系，按不同试卷统计考点，提供自编样课和 Docker Compose 部署。",
+    "tags": [
+      "React",
+      "FastAPI",
+      "PostgreSQL",
+      "LLM"
+    ],
+    "featured": true
+  },
+  {
     "name": "林地守卫战",
     "cover": "assets/projects/woodland.webp",
     "alt": "水豚衔着橘子穿过月下树林",
