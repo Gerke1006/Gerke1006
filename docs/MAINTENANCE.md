@@ -80,3 +80,6 @@ python scripts/validate.py --links
 
 ## 动态封面
 修改 assets/hero 下的 cover、night、game、agent WebP 或字幕后，运行 python scripts/build_roles.py 重建 roles.svg。三幕各 5 秒。减少动态效果时使用静态封面。日历轨迹由 scripts/sync_contributions.py 随贡献数据生成。
+
+### 人物与镜头
+以 design/gerke.webp 为人物设定基准。沿用原图低饱和的灰蓝发色、柔和肤色和块面阴影，避免将界面强调色用作头发底色。保留 C++ 床头侧视，游戏场景用正面仰拍，Agent 场景从肩后俯拍。换图时检查左侧斜切边是否挡住主体，并在完整循环中比较三幕的发色和景别。
