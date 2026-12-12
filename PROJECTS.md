@@ -28,7 +28,7 @@
 
 ### StudyLoop
 
-<a href="https://github.com/Gerke1006/StudyLoop"><picture><img src="assets/projects/studyloop.webp" width="600" alt="StudyLoop。知识泡泡展示死锁预防及其与资源分配的联系。把课件、笔记和试卷整理成知识泡泡图，查看原文并找出常考且不熟的概念。"></picture></a>
+<a href="https://github.com/Gerke1006/StudyLoop"><picture><img src="assets/projects/studyloop.webp" width="600" alt="StudyLoop。知识泡泡展示二叉树层序遍历与队列的联系。把课件、笔记和试卷整理成知识泡泡图，查看原文并找出常考且不熟的概念。"></picture></a>
 
 **[StudyLoop](https://github.com/Gerke1006/StudyLoop)**　React · FastAPI · PostgreSQL · LLM
 
