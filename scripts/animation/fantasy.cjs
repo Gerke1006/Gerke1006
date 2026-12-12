@@ -91,20 +91,6 @@ function fantasy(g, art, plate, t) {
       dot(742, 264, 2 + invite, "#fffcf3");
       dot(866, 248, 2 + invite, "#fffcf3");
     }
-    // In-between drawings of the smile.
-    if (invite > 0.01) {
-      fill("M762 345Q814 334 850 336L848 349L765 355Z", "#d4b4b2");
-      stroke(
-        "M766 350 Q783 " +
-          (345 + 11 * invite) +
-          " 808 " +
-          (345 + 7 * invite) +
-          " T846 " +
-          (341 - 5 * invite),
-        "#594556",
-        2.9,
-      );
-    }
   });
   cut(
     "M527 312L746 426L846 490L940 514L1025 444L1081 490L1073 545L1127 572L1144 631L1185 662L1145 670L1081 637L954 635L766 547L720 555L668 514L654 474L603 416Z",
