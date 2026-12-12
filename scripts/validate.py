@@ -26,6 +26,9 @@ def verify_image(path):
     if path.suffix == '.webp':
         ok = (data[:4] == b'RIFF' and data[8:12] == b'WEBP'
               and len(data) == int.from_bytes(data[4:8], 'little') + 8)
+    elif path.suffix == '.gif':
+        ok = (data.startswith(b'GIF89a') and data.endswith(b';')
+              and b'NETSCAPE2.0' in data and data.count(b'\x21\xf9\x04') > 1)
     elif path.suffix == '.png':
         ok = data.startswith(b'\x89PNG\r\n\x1a\n') and data[-8:-4] == b'IEND'
     elif path.suffix == '.jpg':

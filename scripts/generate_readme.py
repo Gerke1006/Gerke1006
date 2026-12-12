@@ -97,7 +97,8 @@ def documents(profile, projects):
     jacket = ('<p align="center"><a href="PROJECTS.md"><picture>'
               '<source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero/night.webp">'
               '<source media="(prefers-reduced-motion: reduce)" srcset="assets/hero/cover.webp">'
-              '<img src="assets/hero/roles.svg" width="1400" alt="Gerke · C++ 开发、游戏开发与 Agent 开发">'
+              '<source media="(prefers-color-scheme: dark)" srcset="assets/hero/roles-night.gif">'
+              '<img src="assets/hero/roles.gif" width="980" alt="Gerke · C++ 开发、游戏开发与 Agent 开发">'
               '</a></p>')
     navigation = ' · '.join([
         '<a href="PROJECTS.md">项目目录</a>',
