@@ -1,4 +1,5 @@
 from pathlib import Path
+from portrait_motion import filters
 from base64 import b64encode
 root=Path(__file__).resolve().parents[1]/'assets/hero'
 def data(name):
@@ -16,6 +17,7 @@ text{font: bold 55px Consolas,'Microsoft YaHei',sans-serif;fill:#514496}
 @keyframes shine{0%,100%{opacity:0}50%{opacity:.88}}
 @keyframes blink{50%{opacity:0}}
 @media(prefers-reduced-motion:no-preference){
+.rig0{filter:url(#rig0)}.rig1{filter:url(#rig1)}.rig2{filter:url(#rig2)}
 .scene{animation:show 15s infinite linear}
 .char{animation:type 15s infinite}
 .lids{animation:closeEyes 3.75s linear infinite}
@@ -25,11 +27,15 @@ text{font: bold 55px Consolas,'Microsoft YaHei',sans-serif;fill:#514496}
 </style>
 <clipPath id="art"><path d="M632 0H1400V536H554Z"/></clipPath>
 """
+svg+='<defs>'+filters()+'</defs>'
 for n in ['cover','night']:
-    svg+=f'<image class="{n if n=="cover" else "dark"}" width="1400" height="536" href="{data(n)}"/>'
+    svg+=f'<image id="{n}" class="{n if n=="cover" else "dark"}" width="1400" height="536" href="{data(n)}"/>'
 for i,(name,label) in enumerate([('cover','C++ 开发'),('game','游戏开发'),('agent','Agent 开发')]):
     delay=i*5-15
     svg+=f'<g class="scene {"first" if not i else ""}" style="animation-delay:{delay}s">'
+    svg+=f'<g clip-path="url(#art)"><g class="rig{i}">'
+    if not i:
+        svg+='<use href="#cover"/><use href="#night"/>'
     if i:
         svg+=f'<image clip-path="url(#art)" x="554" width="846" height="536" preserveAspectRatio="xMidYMin slice" href="{data(name)}"/>'
     # Eyelids are drawn in each source illustration's pixel coordinates.
@@ -46,6 +52,7 @@ for i,(name,label) in enumerate([('cover','C++ 开发'),('game','游戏开发'),
     else:
         for j,(x,y) in enumerate([(905,228),(1002,194),(1085,270),(1008,288)]):
             svg+=f'<circle class="spark" style="animation-delay:{-j*.55}s" cx="{554+x*846/1536}" cy="{y*846/1536}" r="4" fill="#fff"/>'
+    svg+='</g></g>'
     svg+='<text x="60" y="420">'
     for j,c in enumerate(label):
         svg+=f'<tspan class="char" style="animation-delay:{delay+j*.14:.2f}s">{c}</tspan>'

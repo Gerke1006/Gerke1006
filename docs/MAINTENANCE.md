@@ -83,3 +83,4 @@ python scripts/validate.py --links
 
 ### 人物与镜头
 以 design/gerke.webp 为人物设定基准。沿用原图低饱和的灰蓝发色、柔和肤色和块面阴影，避免将界面强调色用作头发底色。保留 C++ 床头侧视，游戏场景用正面仰拍，Agent 场景从肩后俯拍。换图时检查左侧斜切边是否挡住主体，并在完整循环中比较三幕的发色和景别。
+三幕的局部运动参数位于 scripts/portrait_motion.py。更换插画后校准头肩、发梢、手指与衣料的坐标，并在 scripts/build_roles.py 中检查闭眼路径。重新生成后以图片方式预览整个循环。
