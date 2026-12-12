@@ -77,3 +77,6 @@ python scripts/validate.py --links
 
 展示条件见 [GitHub 关于个人资料 README 的说明](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme)。
 
+
+## 动态封面
+修改 assets/hero 下的 cover、night、game、agent WebP 或字幕后，运行 python scripts/build_roles.py 重建 roles.svg。三幕各 5 秒。减少动态效果时使用静态封面。日历轨迹由 scripts/sync_contributions.py 随贡献数据生成。

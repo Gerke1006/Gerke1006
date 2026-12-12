@@ -1,11 +1,6 @@
 <!-- Generated from profile.json and projects.json. See docs/MAINTENANCE.md. -->
 
-<p align="center"><a href="PROJECTS.md"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero/compact-night.webp">
-  <source media="(max-width: 600px)" srcset="assets/hero/compact.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero/night.webp">
-  <img src="assets/hero/cover.webp" width="1400" alt="Gerke 靠在床头用笔记本电脑写代码">
-</picture></a></p>
+<p align="center"><a href="PROJECTS.md"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero/night.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero/cover.webp"><img src="assets/hero/roles.svg" width="1400" alt="Gerke · C++ 开发、游戏开发与 Agent 开发"></a></p>
 
 <p align="center"><picture>
   <source media="(max-width: 600px)" srcset="assets/contributions/calendar-compact.svg">
