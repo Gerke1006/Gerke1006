@@ -60,15 +60,6 @@ def box(x, y, size, level):
     return f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="3" class="d{level}"/>'
 
 
-def trail(x, y, step, row_step, size):
-    points = [(x + col*step + size/2, y + row*row_step + size/2)
-              for row in range(7) for col in (range(15) if row%2==0 else reversed(range(15)))]
-    path = 'M' + ' L'.join(f'{a} {b}' for a,b in points)
-    return (f'<path class="trail" d="{path}" fill="none" stroke="#9773ff" '
-            'stroke-width="9" stroke-linecap="round" pathLength="110" stroke-dasharray="5 115"/>'
-            f'<path class="trail" d="{path}" fill="none" stroke="#e9e3ff" '
-            'stroke-width="5" stroke-linecap="round" pathLength="110" stroke-dasharray=".1 119.9"/>')
-
 def chart(start, end, days, roles, compact):
     width, height = (420, 232) if compact else (840, 193)
     primary_role, *other_roles = roles
@@ -95,7 +86,6 @@ def chart(start, end, days, roles, compact):
         '@media (prefers-reduced-motion:no-preference){',
         '.intro{animation:reveal .65s ease-out backwards}',
         '}',
-        '.trail{opacity:0}@keyframes traverse{from{stroke-dashoffset:6}to{stroke-dashoffset:-114}}@media(prefers-reduced-motion:no-preference){.trail{opacity:1;animation:traverse 20s linear infinite}}',
         '</style>',
         f'<rect class="panel" x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="12"/>',
         '<g font-family="system-ui, Microsoft YaHei, sans-serif">',
@@ -117,7 +107,6 @@ def chart(start, end, days, roles, compact):
         column, row = divmod((day - start).days, 7)
         out.append(box(x + column * step, y + row * row_step, size, level))
 
-    out.append(trail(x, y, step, row_step, size))
     out.extend(['</g>', '</svg>'])
     return '\n'.join(out) + '\n'
 
