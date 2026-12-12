@@ -8,11 +8,15 @@
 .panel{fill:#1b2031;stroke:#464c64}.ink{fill:#eef0fb}.muted{fill:#b5bdd4}
 .d0{fill:#343849}.d1{fill:#0e6338}.d2{fill:#17894b}.d3{fill:#2bbd65}.d4{fill:#65e38e}
 }
+@keyframes reveal{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:no-preference){
+.intro{animation:reveal .65s ease-out backwards}
+}
 </style>
 <rect class="panel" x=".5" y=".5" width="419" height="231" rx="12"/>
 <g font-family="system-ui, Microsoft YaHei, sans-serif">
-<text class="ink" x="28" y="32" font-size="23" font-weight="700">软件工程师</text>
-<text class="muted" x="28" y="56" font-size="15">C++开发 / agent开发 / 游戏开发</text>
+<text class="ink intro" x="28" y="32" font-size="23" font-weight="700">软件工程师</text>
+<text class="muted" x="28" y="56" font-size="15"><tspan class="intro" style="animation-delay:850ms">C++开发</tspan><tspan class="intro" style="animation-delay:1700ms"> / agent开发</tspan><tspan class="intro" style="animation-delay:2550ms"> / 游戏开发</tspan></text>
 <text class="muted" x="31" y="73" font-size="11">8月</text>
 <text class="muted" x="55" y="73" font-size="11">9月</text>
 <text class="muted" x="151" y="73" font-size="11">10月</text>

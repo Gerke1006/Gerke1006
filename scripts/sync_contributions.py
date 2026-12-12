@@ -82,13 +82,19 @@ def chart(start, end, days, roles, compact):
         '.panel{fill:#1b2031;stroke:#464c64}.ink{fill:#eef0fb}.muted{fill:#b5bdd4}',
         '.d0{fill:#343849}.d1{fill:#0e6338}.d2{fill:#17894b}.d3{fill:#2bbd65}.d4{fill:#65e38e}',
         '}',
+        '@keyframes reveal{from{opacity:0}to{opacity:1}}',
+        '@media (prefers-reduced-motion:no-preference){',
+        '.intro{animation:reveal .65s ease-out backwards}',
+        '}',
         '</style>',
         f'<rect class="panel" x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="12"/>',
         '<g font-family="system-ui, Microsoft YaHei, sans-serif">',
-        f'<text class="ink" x="{text_x}" y="{title_y}" font-size="{23 if compact else 34}" '
+        f'<text class="ink intro" x="{text_x}" y="{title_y}" font-size="{23 if compact else 34}" '
         f'font-weight="700">{escape(primary_role)}</text>',
         f'<text class="muted" x="{text_x}" y="{roles_y}" font-size="{15 if compact else 21}">'
-        f'{escape(" / ".join(other_roles))}</text>',
+        + ''.join(f'<tspan class="intro" style="animation-delay:{i * 850}ms">'
+                  f'{" / " if i > 1 else ""}{escape(role)}</tspan>'
+                  for i, role in enumerate(other_roles, 1)) + '</text>',
     ]
     previous_month = None
     for index in range(WEEKS):
