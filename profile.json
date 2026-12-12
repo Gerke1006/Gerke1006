@@ -2,5 +2,6 @@
   "brand": "Gerke",
   "github": "Gerke1006",
   "roles": ["软件工程师", "C++开发", "agent开发", "游戏开发"],
-  "links": []
+  "links": [{"label":"GerkeSkill · 开发与学习","url":"docs/GERKE-SKILL.md"},{"label":"Gerke Material Library · UI 素材库","url":"docs/GERKE-MATERIAL.md"}]
 }
+

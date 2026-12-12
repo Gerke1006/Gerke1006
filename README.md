@@ -12,7 +12,7 @@
   <img src="assets/contributions/calendar.svg" width="1400" alt="软件工程师 / C++开发 / agent开发 / 游戏开发 · GitHub 公开贡献日历">
 </picture></p>
 
-<p align="center"><a href="PROJECTS.md">项目目录</a></p>
+<p align="center"><a href="PROJECTS.md">项目目录</a> · <a href="docs/GERKE-SKILL.md">GerkeSkill · 开发与学习</a> · <a href="docs/GERKE-MATERIAL.md">Gerke Material Library · UI 素材库</a></p>
 
 ---
 
