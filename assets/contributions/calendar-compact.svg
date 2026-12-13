@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="232" viewBox="0 0 420 232" role="img" aria-labelledby="activity-title activity-desc">
 <title id="activity-title">软件工程师 / C++开发 / agent开发 / 游戏开发</title>
-<desc id="activity-desc">2026-08-30 至 2026-12-12 的 GitHub 公开贡献日历，共显示十五周。</desc>
+<desc id="activity-desc">2026-09-06 至 2026-12-13 的 GitHub 公开贡献日历，共显示十五周。</desc>
 <style>
 .panel{fill:#f3f2f7;stroke:#c7c9d6}.ink{fill:#202641}.muted{fill:#51596e}
 .d0{fill:#dedfe8}.d1{fill:#aceebb}.d2{fill:#4ac26b}.d3{fill:#2da44e}.d4{fill:#116329}
@@ -17,11 +17,10 @@
 <g font-family="system-ui, Microsoft YaHei, sans-serif">
 <text class="ink intro" x="28" y="32" font-size="23" font-weight="700">软件工程师</text>
 <text class="muted" x="28" y="56" font-size="15"><tspan class="intro" style="animation-delay:850ms">C++开发</tspan><tspan class="intro" style="animation-delay:1700ms"> / agent开发</tspan><tspan class="intro" style="animation-delay:2550ms"> / 游戏开发</tspan></text>
-<text class="muted" x="31" y="73" font-size="11">8月</text>
-<text class="muted" x="55" y="73" font-size="11">9月</text>
-<text class="muted" x="151" y="73" font-size="11">10月</text>
-<text class="muted" x="247" y="73" font-size="11">11月</text>
-<text class="muted" x="367" y="73" font-size="11">12月</text>
+<text class="muted" x="31" y="73" font-size="11">9月</text>
+<text class="muted" x="127" y="73" font-size="11">10月</text>
+<text class="muted" x="223" y="73" font-size="11">11月</text>
+<text class="muted" x="343" y="73" font-size="11">12月</text>
 <rect x="31" y="83" width="16" height="16" rx="3" class="d0"/>
 <rect x="31" y="103" width="16" height="16" rx="3" class="d0"/>
 <rect x="31" y="123" width="16" height="16" rx="3" class="d0"/>
@@ -36,7 +35,7 @@
 <rect x="55" y="163" width="16" height="16" rx="3" class="d0"/>
 <rect x="55" y="183" width="16" height="16" rx="3" class="d0"/>
 <rect x="55" y="203" width="16" height="16" rx="3" class="d0"/>
-<rect x="79" y="83" width="16" height="16" rx="3" class="d0"/>
+<rect x="79" y="83" width="16" height="16" rx="3" class="d1"/>
 <rect x="79" y="103" width="16" height="16" rx="3" class="d0"/>
 <rect x="79" y="123" width="16" height="16" rx="3" class="d0"/>
 <rect x="79" y="143" width="16" height="16" rx="3" class="d0"/>
@@ -50,7 +49,7 @@
 <rect x="103" y="163" width="16" height="16" rx="3" class="d0"/>
 <rect x="103" y="183" width="16" height="16" rx="3" class="d0"/>
 <rect x="103" y="203" width="16" height="16" rx="3" class="d0"/>
-<rect x="127" y="83" width="16" height="16" rx="3" class="d1"/>
+<rect x="127" y="83" width="16" height="16" rx="3" class="d0"/>
 <rect x="127" y="103" width="16" height="16" rx="3" class="d0"/>
 <rect x="127" y="123" width="16" height="16" rx="3" class="d0"/>
 <rect x="127" y="143" width="16" height="16" rx="3" class="d0"/>
@@ -91,41 +90,35 @@
 <rect x="247" y="143" width="16" height="16" rx="3" class="d0"/>
 <rect x="247" y="163" width="16" height="16" rx="3" class="d0"/>
 <rect x="247" y="183" width="16" height="16" rx="3" class="d0"/>
-<rect x="247" y="203" width="16" height="16" rx="3" class="d0"/>
-<rect x="271" y="83" width="16" height="16" rx="3" class="d0"/>
-<rect x="271" y="103" width="16" height="16" rx="3" class="d0"/>
+<rect x="247" y="203" width="16" height="16" rx="3" class="d2"/>
+<rect x="271" y="83" width="16" height="16" rx="3" class="d1"/>
+<rect x="271" y="103" width="16" height="16" rx="3" class="d1"/>
 <rect x="271" y="123" width="16" height="16" rx="3" class="d0"/>
 <rect x="271" y="143" width="16" height="16" rx="3" class="d0"/>
 <rect x="271" y="163" width="16" height="16" rx="3" class="d0"/>
-<rect x="271" y="183" width="16" height="16" rx="3" class="d0"/>
-<rect x="271" y="203" width="16" height="16" rx="3" class="d2"/>
+<rect x="271" y="183" width="16" height="16" rx="3" class="d1"/>
+<rect x="271" y="203" width="16" height="16" rx="3" class="d0"/>
 <rect x="295" y="83" width="16" height="16" rx="3" class="d1"/>
 <rect x="295" y="103" width="16" height="16" rx="3" class="d1"/>
-<rect x="295" y="123" width="16" height="16" rx="3" class="d0"/>
+<rect x="295" y="123" width="16" height="16" rx="3" class="d1"/>
 <rect x="295" y="143" width="16" height="16" rx="3" class="d0"/>
 <rect x="295" y="163" width="16" height="16" rx="3" class="d0"/>
-<rect x="295" y="183" width="16" height="16" rx="3" class="d1"/>
+<rect x="295" y="183" width="16" height="16" rx="3" class="d0"/>
 <rect x="295" y="203" width="16" height="16" rx="3" class="d0"/>
-<rect x="319" y="83" width="16" height="16" rx="3" class="d1"/>
+<rect x="319" y="83" width="16" height="16" rx="3" class="d2"/>
 <rect x="319" y="103" width="16" height="16" rx="3" class="d1"/>
 <rect x="319" y="123" width="16" height="16" rx="3" class="d1"/>
 <rect x="319" y="143" width="16" height="16" rx="3" class="d0"/>
-<rect x="319" y="163" width="16" height="16" rx="3" class="d0"/>
-<rect x="319" y="183" width="16" height="16" rx="3" class="d0"/>
-<rect x="319" y="203" width="16" height="16" rx="3" class="d0"/>
+<rect x="319" y="163" width="16" height="16" rx="3" class="d1"/>
+<rect x="319" y="183" width="16" height="16" rx="3" class="d2"/>
+<rect x="319" y="203" width="16" height="16" rx="3" class="d1"/>
 <rect x="343" y="83" width="16" height="16" rx="3" class="d2"/>
-<rect x="343" y="103" width="16" height="16" rx="3" class="d1"/>
-<rect x="343" y="123" width="16" height="16" rx="3" class="d1"/>
-<rect x="343" y="143" width="16" height="16" rx="3" class="d0"/>
+<rect x="343" y="103" width="16" height="16" rx="3" class="d2"/>
+<rect x="343" y="123" width="16" height="16" rx="3" class="d4"/>
+<rect x="343" y="143" width="16" height="16" rx="3" class="d1"/>
 <rect x="343" y="163" width="16" height="16" rx="3" class="d1"/>
 <rect x="343" y="183" width="16" height="16" rx="3" class="d2"/>
-<rect x="343" y="203" width="16" height="16" rx="3" class="d1"/>
-<rect x="367" y="83" width="16" height="16" rx="3" class="d2"/>
-<rect x="367" y="103" width="16" height="16" rx="3" class="d2"/>
-<rect x="367" y="123" width="16" height="16" rx="3" class="d4"/>
-<rect x="367" y="143" width="16" height="16" rx="3" class="d1"/>
-<rect x="367" y="163" width="16" height="16" rx="3" class="d1"/>
-<rect x="367" y="183" width="16" height="16" rx="3" class="d2"/>
-<rect x="367" y="203" width="16" height="16" rx="3" class="d4"/>
+<rect x="343" y="203" width="16" height="16" rx="3" class="d4"/>
+<rect x="367" y="83" width="16" height="16" rx="3" class="d1"/>
 </g>
 </svg>
