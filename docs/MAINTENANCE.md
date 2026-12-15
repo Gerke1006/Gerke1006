@@ -13,7 +13,7 @@ python scripts/validate.py
 | --- | --- |
 | `profile.json` | 字标、身份、公开 GitHub 用户名与其他链接 |
 | `projects.json` | 经过人工确认的项目、顺序、简介、技术标签和封面路径 |
-| `assets/hero/` | 三幕 GIF 封面及明暗两版静态图 |
+| `assets/hero/` | 两幕 GIF 封面及明暗两版静态图 |
 | `assets/contributions/` | README 顶部的公开贡献图，分桌面与窄屏 |
 | `assets/projects/` | 主页直接加载的项目封面 |
 | `design/` | 插画母图及动画分层使用的背景底图 |
@@ -80,7 +80,7 @@ python scripts/validate.py --links
 
 ## 动态封面
 
-主页按明暗偏好加载 roles.gif 或 roles-night.gif。每幕 72 帧，每帧 70 毫秒，三幕循环一次约 15 秒。系统开启减少动态效果时优先显示静态 WebP。贡献日历独立更新。
+主页按明暗偏好加载 roles.gif 或 roles-night.gif。每幕 72 帧，每帧 70 毫秒，两幕循环一次约 10 秒。系统开启减少动态效果时优先显示静态 WebP。贡献日历独立更新。
 
 只有更改插画或动画才需要重新渲染。使用 Node.js 22 或 24，安装 Consolas 和微软雅黑字体。在仓库根目录运行以下命令。
 
@@ -91,6 +91,6 @@ python scripts/validate.py
 ~~~
 
 - 原画在 assets/hero，补绘的背景在 design/*-plate.webp。背景负责填补头部、手指和衣料移动后露出的区域。
-- scripts/animation/cels.cjs 包含共用的绘制函数、眨眼和床头场景。fantasy.cjs 控制游戏人物、围巾和掌心光点。studio.cjs 控制办公场景。render.cjs 负责字幕、转场和 GIF 编码。
-- 更换人物时参考 design/gerke.webp 的灰蓝发色与块面阴影。保留床头侧视、游戏正面仰拍与办公肩后俯拍。按原图像素校准各层遮罩、关节和眼睑，检查整轮播放中头发、下巴和手指边缘是否露底。
+- scripts/animation/cels.cjs 包含共用的绘制函数、眨眼和床头场景。studio.cjs 控制办公场景。render.cjs 负责字幕、转场和 GIF 编码。
+- 更换人物时参考 design/gerke.webp 的灰蓝发色与块面阴影。保留床头侧视与办公肩后俯拍。按原图像素校准各层遮罩、关节和眼睑，检查整轮播放中头发、下巴和手指边缘是否露底。
 - 仅检查构图时运行 node scripts/animation/render.cjs preview.png 生成对照图。预览图无需提交。

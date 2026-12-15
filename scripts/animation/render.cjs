@@ -3,11 +3,11 @@ const { GIFEncoder, quantize } = require("gifenc");
 const { bedroom } = require("./cels.cjs");
 const fs = require("node:fs"),
   path = require("node:path");
-const draw = [bedroom, require("./fantasy.cjs"), require("./studio.cjs")];
+const draw = [bedroom, require("./studio.cjs")];
 const root = path.join(__dirname, "../.."),
   hero = path.join(root, "assets/hero");
-const roles = ["C++ 开发", "游戏开发", "Agent 开发"],
-  names = ["cover", "game", "agent"];
+const roles = ["C++ 开发", "Agent 开发"],
+  names = ["cover", "agent"];
 const frames = 72,
   delay = 70,
   W = 980,
@@ -32,14 +32,14 @@ function paint(i, f, dark) {
   g.save();
   g.scale(W / 1400, H / 536);
   g.imageSmoothingQuality = "high";
-  g.drawImage(images[dark ? 3 : 0], 0, 0);
+  g.drawImage(images[dark ? names.length : 0], 0, 0);
   drawScene(i, t);
   // A short diagonal wipe, with the label stationary and on its own track.
   if (f >= frames - 6) {
     const x = 1420 - (f - frames + 7) * 127;
     g.save();
     g.clip(new Path2D("M" + x + " 0H1400V536H" + (x - 80) + "Z"));
-    drawScene((i + 1) % 3, 0);
+    drawScene((i + 1) % names.length, 0);
     g.restore();
   }
   const label = roles[i].slice(0, Math.min(roles[i].length, 1 + Math.floor(f / 2.4)));
@@ -47,7 +47,7 @@ function paint(i, f, dark) {
   g.font = 'bold 55px "Consolas","Microsoft YaHei"';
   g.fillText(label, 60, 421);
   if (f < 20 || f % 14 < 8) g.fillRect(67 + g.measureText(label).width, 417, 25, 5);
-  for (let j = 0; j < 3; j++) {
+  for (let j = 0; j < names.length; j++) {
     g.fillStyle = dark ? "#b5a3f5" : "#7865cb";
     g.globalAlpha = j === i ? 1 : 0.29;
     g.beginPath();
@@ -93,9 +93,9 @@ async function run() {
     plates.push(await loadImage(path.join(root, "design", name + "-plate.webp")));
   const preview = process.argv[2];
   if (preview) {
-    const sheet = createCanvas(2 * 590, 3 * H),
+    const sheet = createCanvas(2 * 590, names.length * H),
       s = sheet.getContext("2d");
-    for (let i = 0; i < 3; i++)
+    for (let i = 0; i < names.length; i++)
       for (let j = 0; j < 2; j++) {
         paint(i, j ? 36 : 3, false);
         s.drawImage(canvas, W - 590, 0, 590, H, j * 590, i * H, 590, H);
@@ -106,7 +106,7 @@ async function run() {
   for (const dark of [false, true]) {
     const enc = GIFEncoder();
     let previous;
-    for (let i = 0; i < 3; i++) {
+    for (let i = 0; i < names.length; i++) {
       const { map, palette } = table(paint(i, 28, dark));
       for (let f = 0; f < frames; f++) {
         const pixels = map(paint(i, f, dark));

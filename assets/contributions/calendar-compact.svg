@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="232" viewBox="0 0 420 232" role="img" aria-labelledby="activity-title activity-desc">
-<title id="activity-title">软件工程师 / C++开发 / agent开发 / 游戏开发</title>
+<title id="activity-title">软件工程师 / C++开发 / agent开发</title>
 <desc id="activity-desc">2026-09-06 至 2026-12-14 的 GitHub 公开贡献日历，共显示十五周。</desc>
 <style>
 .panel{fill:#f3f2f7;stroke:#c7c9d6}.ink{fill:#202641}.muted{fill:#51596e}
@@ -16,7 +16,7 @@
 <rect class="panel" x=".5" y=".5" width="419" height="231" rx="12"/>
 <g font-family="system-ui, Microsoft YaHei, sans-serif">
 <text class="ink intro" x="28" y="32" font-size="23" font-weight="700">软件工程师</text>
-<text class="muted" x="28" y="56" font-size="15"><tspan class="intro" style="animation-delay:850ms">C++开发</tspan><tspan class="intro" style="animation-delay:1700ms"> / agent开发</tspan><tspan class="intro" style="animation-delay:2550ms"> / 游戏开发</tspan></text>
+<text class="muted" x="28" y="56" font-size="15"><tspan class="intro" style="animation-delay:850ms">C++开发</tspan><tspan class="intro" style="animation-delay:1700ms"> / agent开发</tspan></text>
 <text class="muted" x="31" y="73" font-size="11">9月</text>
 <text class="muted" x="127" y="73" font-size="11">10月</text>
 <text class="muted" x="223" y="73" font-size="11">11月</text>

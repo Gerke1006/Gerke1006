@@ -1,10 +1,10 @@
 <!-- Generated from profile.json and projects.json. See docs/MAINTENANCE.md. -->
 
-<p align="center"><a href="PROJECTS.md"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero/night.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero/cover.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/hero/roles-night.gif"><img src="assets/hero/roles.gif" width="980" alt="Gerke · C++ 开发、游戏开发与 Agent 开发"></a></p>
+<p align="center"><a href="PROJECTS.md"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero/night.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero/cover.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/hero/roles-night.gif"><img src="assets/hero/roles.gif" width="980" alt="Gerke · C++ 开发与 Agent 开发"></a></p>
 
 <p align="center"><picture>
   <source media="(max-width: 600px)" srcset="assets/contributions/calendar-compact.svg">
-  <img src="assets/contributions/calendar.svg" width="1400" alt="软件工程师 / C++开发 / agent开发 / 游戏开发 · GitHub 公开贡献日历">
+  <img src="assets/contributions/calendar.svg" width="1400" alt="软件工程师 / C++开发 / agent开发 · GitHub 公开贡献日历">
 </picture></p>
 
 <p align="center"><a href="PROJECTS.md">项目目录</a> · <a href="docs/GERKE-SKILL.md">GerkeSkill · 开发与学习</a> · <a href="docs/GERKE-MATERIAL.md">Gerke Material Library · UI 素材库</a></p>
@@ -23,10 +23,6 @@
 
 <p>
   <a href="https://github.com/Gerke1006/StudyLoop"><picture><img src="assets/projects/studyloop.webp" width="49%" alt="StudyLoop。知识泡泡展示二叉树层序遍历与队列的联系。把课件、笔记和试卷整理成知识泡泡图，查看原文并找出常考且不熟的概念。"></picture></a>
-  <a href="https://github.com/Gerke1006/Qoder_Game"><picture><img src="assets/projects/woodland.webp" width="49%" alt="林地守卫战。水豚衔着橘子穿过月下树林。在随机地图中走位、升级，完成五轮生存试炼并迎战首领。"></picture></a>
-</p>
-
-<p>
   <a href="https://github.com/Gerke1006/daily-ai-news"><picture><img src="assets/projects/daily.webp" width="49%" alt="每日 AI 事件。叠放的报纸与经纬线地球图。按日归档的 AI 新闻短摘要，每条保留原文入口。"></picture></a>
 </p>
 
