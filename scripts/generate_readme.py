@@ -12,7 +12,7 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 NOTICE = '<!-- Generated from profile.json and projects.json. See docs/MAINTENANCE.md. -->'
 SECTIONS = (
-    ('works', '精选项目', '更多精选项目'),
+    ('works', '项目', '更多项目'),
     ('knowledge', '知识文档', '更多知识文档'),
     ('skills', 'Skills', '更多 Skills'),
 )

@@ -11,7 +11,7 @@
 
 ---
 
-## 精选项目
+## 项目
 
 <p>
   <a href="docs/DOCUMENT-ETL.md"><picture><img src="assets/projects/document-etl.webp" width="49%" alt="文档抽取工作台。流程图展示 Word 表格经领域知识与字段映射写入 Excel。上传 Word 文档，将表格转为结构化记录，再填进 Excel 模板。"></picture></a>
@@ -19,7 +19,7 @@
 </p>
 
 <details>
-<summary><strong>更多精选项目</strong></summary>
+<summary><strong>更多项目</strong></summary>
 
 <p>
   <a href="https://github.com/Gerke1006/StudyLoop"><picture><img src="assets/projects/studyloop.webp" width="49%" alt="StudyLoop。知识泡泡展示二叉树层序遍历与队列的联系。把课件、笔记和试卷整理成知识泡泡图，查看原文并找出常考且不熟的概念。"></picture></a>
