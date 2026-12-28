@@ -16,6 +16,16 @@
 
 支持 EPUB、TXT 和 Markdown。可按阅读进度限制发给模型的内容，在发送前核对选段和记忆，再从回答中的引用跳回原文。
 
+### 文章排版助手
+
+<a href="docs/ARTICLE-TYPESETTER.md"><picture><img src="assets/projects/article-typesetter.webp" width="600" alt="文章排版助手。排版后的稿纸和留出互动按钮位置的手机预览。把长文自动排成多张图片，发布前在小红书和抖音模拟界面中逐页检查。"></picture></a>
+
+**[文章排版助手](docs/ARTICLE-TYPESETTER.md)**　JavaScript · Canvas · Noto Serif SC
+
+把长文自动排成多张图片，发布前在小红书和抖音模拟界面中逐页检查。
+
+单个 HTML 文件即可离线使用。支持局部加粗、拖入封面和手动换页，可下载单页 PNG 或整篇 ZIP。
+
 ### 文档抽取工作台
 
 <a href="docs/DOCUMENT-ETL.md"><picture><img src="assets/projects/document-etl.webp" width="600" alt="文档抽取工作台。流程图展示 Word 表格经领域知识与字段映射写入 Excel。上传 Word 文档，将表格转为结构化记录，再填进 Excel 模板。"></picture></a>
