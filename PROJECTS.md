@@ -6,6 +6,16 @@
 
 ## 项目
 
+### 书阁 Shuge
+
+<a href="docs/SHUGE.md"><picture><img src="assets/projects/shuge.png" width="600" alt="书阁 Shuge。书页上方，月亮从远山升起，一叶帆船驶过湖面。在 Windows 上离线读书、做摘记，把问题留在书页旁，想讨论时再启用 AI 伴读。"></picture></a>
+
+**[书阁 Shuge](docs/SHUGE.md)**　Electron · React · TypeScript · SQLite
+
+在 Windows 上离线读书、做摘记，把问题留在书页旁，想讨论时再启用 AI 伴读。
+
+支持 EPUB、TXT 和 Markdown。可按阅读进度限制发给模型的内容，在发送前核对选段和记忆，再从回答中的引用跳回原文。
+
 ### 文章排版助手
 
 <a href="docs/ARTICLE-TYPESETTER.md"><picture><img src="assets/projects/article-typesetter.webp" width="600" alt="文章排版助手。排版后的稿纸和留出互动按钮位置的手机预览。把长文自动排成多张图片，发布前在小红书和抖音模拟界面中逐页检查。"></picture></a>
