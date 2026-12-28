@@ -1,5 +1,21 @@
 [
   {
+    "name": "书阁 Shuge",
+    "cover": "assets/projects/shuge.png",
+    "alt": "书页上方，月亮从远山升起，一叶帆船驶过湖面",
+    "url": "docs/SHUGE.md",
+    "private_repository": "https://github.com/Gerke1006/Shuge",
+    "summary": "在 Windows 上离线读书、做摘记，把问题留在书页旁，想讨论时再启用 AI 伴读。",
+    "detail": "支持 EPUB、TXT 和 Markdown。可按阅读进度限制发给模型的内容，在发送前核对选段和记忆，再从回答中的引用跳回原文。",
+    "tags": [
+      "Electron",
+      "React",
+      "TypeScript",
+      "SQLite"
+    ],
+    "featured": true
+  },
+  {
     "name": "文档抽取工作台",
     "cover": "assets/projects/document-etl.webp",
     "alt": "流程图展示 Word 表格经领域知识与字段映射写入 Excel",
