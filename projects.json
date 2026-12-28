@@ -1,5 +1,20 @@
 [
   {
+    "name": "文章排版助手",
+    "cover": "assets/projects/article-typesetter.webp",
+    "alt": "排版后的稿纸和留出互动按钮位置的手机预览",
+    "url": "docs/ARTICLE-TYPESETTER.md",
+    "private_repository": "https://github.com/Gerke1006/ArticleTypesetter",
+    "summary": "把长文自动排成多张图片，发布前在小红书和抖音模拟界面中逐页检查。",
+    "detail": "单个 HTML 文件即可离线使用。支持局部加粗、拖入封面和手动换页，可下载单页 PNG 或整篇 ZIP。",
+    "tags": [
+      "JavaScript",
+      "Canvas",
+      "Noto Serif SC"
+    ],
+    "featured": true
+  },
+  {
     "name": "文档抽取工作台",
     "cover": "assets/projects/document-etl.webp",
     "alt": "流程图展示 Word 表格经领域知识与字段映射写入 Excel",

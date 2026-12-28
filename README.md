@@ -14,15 +14,19 @@
 ## 项目
 
 <p>
+  <a href="docs/ARTICLE-TYPESETTER.md"><picture><img src="assets/projects/article-typesetter.webp" width="49%" alt="文章排版助手。排版后的稿纸和留出互动按钮位置的手机预览。把长文自动排成多张图片，发布前在小红书和抖音模拟界面中逐页检查。"></picture></a>
   <a href="docs/DOCUMENT-ETL.md"><picture><img src="assets/projects/document-etl.webp" width="49%" alt="文档抽取工作台。流程图展示 Word 表格经领域知识与字段映射写入 Excel。上传 Word 文档，将表格转为结构化记录，再填进 Excel 模板。"></picture></a>
-  <a href="https://github.com/Gerke1006/KnowMotion"><picture><img src="assets/projects/knowmotion.webp" width="49%" alt="KnowMotion。函数曲线与黎曼矩形。从知识点生成带讲解、中文字幕和数学动画的教学视频。"></picture></a>
 </p>
 
 <details>
 <summary><strong>更多项目</strong></summary>
 
 <p>
+  <a href="https://github.com/Gerke1006/KnowMotion"><picture><img src="assets/projects/knowmotion.webp" width="49%" alt="KnowMotion。函数曲线与黎曼矩形。从知识点生成带讲解、中文字幕和数学动画的教学视频。"></picture></a>
   <a href="https://github.com/Gerke1006/StudyLoop"><picture><img src="assets/projects/studyloop.webp" width="49%" alt="StudyLoop。知识泡泡展示二叉树层序遍历与队列的联系。把课件、笔记和试卷整理成知识泡泡图，查看原文并找出常考且不熟的概念。"></picture></a>
+</p>
+
+<p>
   <a href="https://github.com/Gerke1006/daily-ai-news"><picture><img src="assets/projects/daily.webp" width="49%" alt="每日 AI 事件。叠放的报纸与经纬线地球图。按日归档的 AI 新闻短摘要，每条保留原文入口。"></picture></a>
 </p>
 
